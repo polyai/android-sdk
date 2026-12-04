@@ -6,6 +6,8 @@ is pre-1.0, breaking changes bump the **minor** version.
 
 ## [Unreleased]
 
+## [0.12.0] - 2026-12-04
+
 ### Added
 - **Verified context — `Configuration.onContextRequired`**. Pass signed customer
   context (e.g. a customer id) into the conversation so the agent knows who the user is without

@@ -10,7 +10,7 @@ same `CallState` / `PolyError.Voice` / `Environment` vocabulary — no new conce
 
 ## Install
 
-The `0.11.0` artifacts are compiled with Kotlin 2.4. In a fresh Android Studio project, first set the
+The `0.12.0` artifacts are compiled with Kotlin 2.4. In a fresh Android Studio project, first set the
 Kotlin plugin to 2.4.10 (or newer):
 
 ```toml
@@ -24,8 +24,8 @@ Then add these three lines to the app module—not the top-level project file:
 ```kotlin
 // app/build.gradle.kts
 dependencies {
-    implementation("ai.poly:messaging:0.11.0")
-    implementation("ai.poly:voice:0.11.0")
+    implementation("ai.poly:messaging:0.12.0")
+    implementation("ai.poly:voice:0.12.0")
     implementation("androidx.lifecycle:lifecycle-runtime-compose:2.10.0")
 }
 ```
